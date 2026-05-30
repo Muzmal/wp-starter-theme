@@ -1,0 +1,17 @@
+/*
+Theme Name: WP Starter Theme
+Theme URI: https://github.com/Muzmal/wp-starter-theme
+Author: Muzammal Rasool
+Author URI: https://www.linkedin.com/in/muzammal-rasool-2a374010b/
+Description: A clean, lightweight, opinionated WordPress starter theme for custom client projects. Built for speed, maintainability, and Core Web Vitals.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wp-starter
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks
+*/
+
+/* Theme styles are loaded from /assets/css/main.css via enqueue. */
+/* This file exists for theme metadata only. */
